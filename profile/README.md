@@ -1,82 +1,158 @@
+<div align="center">
+
 # 🚀 FIXELD Inteligência
 
-### Transformamos dados, tecnologia e inteligência em soluções.
+### Tecnologia que transforma. Inteligência que impulsiona.
 
-Bem-vindo ao GitHub da **FIXELD Inteligência**!
+**Business Intelligence • Artificial Intelligence • Data Engineering • Software Development**
 
-Somos uma empresa de tecnologia especializada no desenvolvimento de soluções inteligentes, combinando **Business Intelligence, Inteligência Artificial, Engenharia de Dados e Desenvolvimento de Software** para transformar desafios em oportunidades.
+Transformamos dados, tecnologia e inovação em soluções inteligentes para negócios.
 
-Acreditamos que a tecnologia deve simplificar processos, potencializar decisões e impulsionar resultados.
+</div>
 
 ---
 
-## 💡 O que fazemos
+## 🌐 Sobre nós
 
-📊 **Business Intelligence & Analytics**  
-Desenvolvemos soluções de análise de dados, dashboards interativos e indicadores estratégicos que transformam informações em decisões.
+A **FIXELD Inteligência** é uma empresa de tecnologia dedicada ao desenvolvimento de soluções digitais, análise de dados e inteligência aplicada aos negócios.
 
-🤖 **Inteligência Artificial & Automação**  
-Exploramos o potencial da inteligência artificial e da automação para otimizar processos, aumentar a produtividade e criar novas possibilidades.
+Combinamos conhecimento técnico, inovação e visão estratégica para desenvolver soluções que simplificam processos, potencializam decisões e impulsionam resultados.
 
-⚙️ **Engenharia de Dados**  
-Construímos processos de integração, transformação e estruturação de dados, garantindo qualidade, consistência e escalabilidade.
+Nossa atuação integra diferentes áreas da tecnologia, permitindo transformar desafios complexos em soluções eficientes, escaláveis e orientadas ao futuro.
 
-💻 **Desenvolvimento de Software**  
-Criamos aplicações, sistemas e soluções personalizadas, alinhadas às necessidades de cada negócio.
+> **Nossa essência:** conectar dados, tecnologia e inteligência para gerar valor real aos negócios.
 
-☁️ **Infraestrutura & Soluções Cloud**  
-Trabalhamos com tecnologias e ambientes que suportam aplicações, serviços digitais e operações empresariais.
+---
+
+## 💡 Nossas especialidades
+
+### 📊 Business Intelligence & Analytics
+Transformamos dados em informações estratégicas por meio de soluções analíticas que apoiam decisões e proporcionam uma visão clara do desempenho dos negócios.
+
+- Desenvolvimento de dashboards e relatórios interativos
+- Modelagem de dados e indicadores de desempenho (KPIs)
+- Análise de dados e inteligência de negócios
+- Soluções com Microsoft Power BI
+- Integração e transformação de dados
+
+### 🤖 Artificial Intelligence & Automation
+Exploramos o potencial da Inteligência Artificial para desenvolver soluções inovadoras, automatizar processos e ampliar a capacidade de análise e tomada de decisão.
+
+- Inteligência Artificial aplicada aos negócios
+- Automação de processos e fluxos de trabalho
+- Integração de soluções inteligentes
+- Otimização de processos operacionais
+- Aplicações orientadas por IA
+
+### 🗄️ Data Engineering
+Estruturamos e integramos dados para construir ambientes confiáveis, organizados e preparados para análises avançadas.
+
+- Processos ETL e ELT
+- Integração de diferentes fontes de dados
+- Modelagem e transformação de dados
+- Consultas e otimização SQL
+- Qualidade e consistência da informação
+
+### 💻 Software Development
+Desenvolvemos soluções tecnológicas personalizadas, alinhadas às necessidades e aos objetivos de cada organização.
+
+- Desenvolvimento de aplicações web
+- Sistemas e ferramentas empresariais
+- Integração entre plataformas e serviços
+- APIs e automação de processos
+- Soluções digitais sob medida
+
+### ☁️ Infrastructure & Cloud
+Trabalhamos com tecnologias de infraestrutura para apoiar a disponibilidade, a segurança e a evolução de aplicações e serviços digitais.
+
+- Ambientes Linux
+- Containers e Docker
+- Hospedagem de aplicações
+- Administração de servidores
+- Infraestrutura e serviços web
 
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
 
-**Dados & Business Intelligence**
+<div align="center">
 
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
+### Data & Analytics
 
-**Desenvolvimento & Infraestrutura**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Microsoft](https://img.shields.io/badge/Microsoft-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)
 
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
+### Development & Infrastructure
 
-**Inteligência Artificial**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-*Um link potencialmente inseguro foi removido*
-*Um link potencialmente inseguro foi removido*
+### Artificial Intelligence & Automation
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6C3FC5?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-00897B?style=for-the-badge)
+
+</div>
 
 ---
 
 ## 🎯 Nossa missão
 
-**Transformar tecnologia e dados em inteligência aplicada aos negócios.**
+**Transformar dados e tecnologia em inteligência, inovação e resultados.**
 
-Desenvolvemos soluções que conectam informação, inovação e estratégia, ajudando organizações a evoluir através da transformação digital.
+Desenvolver soluções que contribuam para a evolução digital das organizações, conectando conhecimento, tecnologia e estratégia.
 
-## 🌐 Nossos projetos
+## 🔭 Nossa visão
 
-Neste espaço, compartilhamos projetos, ferramentas, componentes e iniciativas relacionados a:
+Ser uma referência em soluções tecnológicas inteligentes, promovendo inovação, eficiência e transformação digital.
 
-- 📈 Business Intelligence e visualização de dados
-- 🧠 Inteligência Artificial e Machine Learning
-- 🔄 Integração e automação de processos
-- 🗄️ Engenharia e modelagem de dados
-- 🖥️ Desenvolvimento de aplicações
-- 🔧 Ferramentas e soluções tecnológicas
+## 💎 Nossos valores
 
----
-
-## 🤝 Vamos construir o futuro?
-
-Acreditamos que grandes soluções surgem da combinação entre conhecimento, colaboração e inovação.
-
-**FIXELD Inteligência**  
-*Tecnologia que transforma. Inteligência que impulsiona.*
+- **Inovação:** explorar novas possibilidades através da tecnologia.
+- **Excelência:** buscar qualidade em cada solução desenvolvida.
+- **Inteligência:** transformar conhecimento e informação em valor.
+- **Confiança:** construir relações transparentes e duradouras.
+- **Evolução:** aprender, melhorar e inovar continuamente.
 
 ---
 
-<sub>© 2026 FIXELD Inteligência. Todos os direitos reservados.</sub>
+## 📂 Nossos repositórios
+
+Este espaço reúne iniciativas, projetos e recursos tecnológicos relacionados às nossas áreas de atuação.
+
+Aqui compartilhamos conhecimento, soluções e componentes que refletem nosso compromisso com a tecnologia e a inovação.
+
+**Principais áreas:**
+
+- 📊 Business Intelligence & Data Analytics
+- 🤖 Artificial Intelligence
+- 🗄️ Data Engineering
+- 💻 Software Development
+- ⚙️ Automation & Integration
+- ☁️ Infrastructure & Cloud
+
+---
+
+## 🤝 Conecte-se conosco
+
+Acreditamos no poder da tecnologia para transformar ideias em soluções e desafios em oportunidades.
+
+Estamos sempre abertos a novas ideias, desafios tecnológicos e oportunidades de colaboração.
+
+<div align="center">
+
+### FIXELD Inteligência
+
+**Dados. Tecnologia. Inovação. Inteligência.**
+
+*Transformando desafios em soluções inteligentes.*
+
+---
+
+© 2026 FIXELD Inteligência. Todos os direitos reservados.
+
+</div>
